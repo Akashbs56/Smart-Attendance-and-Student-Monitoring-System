@@ -1,23 +1,21 @@
-# Python
-.venv/
+
 venv/
+.venv/
 __pycache__/
 *.pyc
-
-# AI models
-*.pt
-*.onnx
-*.caffemodel
-*.invalid
-
-# Private student data
-student_photos/
-**/student_photos/
-attendance.csv
-*.db
-reports/
-**/reports/
-frontend/live_frame.jpg
-
-# Secrets
 .env
+*.db
+*.db-shm
+*.db-wal
+*.csv
+*.jpg
+*.jpeg
+*.png
+student_photos/
+reports/
+*.mp4
+*.avi
+*.pt
+*.h5
+face_recognition_sface_2021dec.invalid
+.vscode/
